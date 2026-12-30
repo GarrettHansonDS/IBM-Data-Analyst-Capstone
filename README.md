@@ -19,7 +19,7 @@ This project cleans, analyzes, and visualizes results from the Stack Overflow De
 
 ## Process
 
-1. **Data cleaning** — resolved structural inconsistencies in the raw survey export not accounted for in the original course template (e.g. The IBM course uses a survey that is updated yearly. This year, the surveyer made it an option for you to choose multiple optins in several questions. The result is that certain columns had fields with lists. In order to analyze and make insights from this data I used python to explode and split the data and make it it's own column)
+1. **Data cleaning** — resolved structural inconsistencies in the raw survey export not accounted for in the original course template (e.g. The IBM course uses a survey that is updated yearly. This year, the surveyor made it an option for you to choose multiple options in several questions. The result is that certain columns had fields with lists. In order to analyze and make insights from this data I used python to explode and split the data and make each its own column)
 2. **Exploratory analysis** — used Python to identify relationships between experience, technology stack, and compensation
 3. **Visualization** — built an interactive dashboard so results can be filtered and explored rather than read as static charts
 4. **Insights** — translated findings into practical takeaways around hiring, skills development, and workforce planning
@@ -31,4 +31,12 @@ This project cleans, analyzes, and visualizes results from the Stack Overflow De
 3. Compensation scales with both age and experience, but job satisfaction shows only a weak correlation with pay, experience matters more to satisfaction than salary does
 4. AWS holds a clear lead as the preferred cloud platform, both currently and for future adoption, ahead of Azure and Google Cloud
 
-**Author:** Garrett Hanson · [LinkedIn](your-link) · IBM Data Analyst Professional Certificate, 2026
+## Repository Structure
+
+- 01-data-collection: API and web scraping labs
+- 02-data-wrangling: duplicates, missing values, imputation and normalization
+- 03-exploratory-analysis: data exploration, distributions, outliers and correlation
+- 04-visualization: chart labs
+- report: final capstone PDF
+
+**Author:** Garrett Hanson · [LinkedIn](https://www.linkedin.com/in/garrett-hanson-80037b331/) · IBM Data Analyst Professional Certificate, 2026
